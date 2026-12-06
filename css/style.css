@@ -1,0 +1,559 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Raleway:wght@400;500;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', sans-serif;
+}
+
+p {
+    font-family: 'Raleway', sans-serif;
+}
+
+.wrapper {
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.clear {
+    clear: both;
+}
+
+
+.nav {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.nav h1 {
+    float: left;
+    text-transform: uppercase;
+}
+
+.nav h1 a {
+    font-family: 'Oswald', sans-serif;
+    color: #96746b;
+    text-decoration: none;
+    font-size: 1em;
+}
+
+.nav ul {
+    float: right;
+    list-style-type: none;
+    margin-top: 0.7em;
+}
+
+.nav ul li {
+    display: inline-block;
+    margin-left: 1.5em;
+}
+
+.nav ul li a {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: #312a26;
+    text-decoration: none;
+}
+
+
+.banner {
+    width: 100%;
+    height: 670px;
+    background-image: url('../images/banner-bg.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.banner-text {
+    position: absolute;
+    top: 38%;
+    left: 7.5%;
+    width: 85%;
+}
+
+.banner-text h2 {
+    font-size: 4em;
+    text-transform: uppercase;
+    color: #c7a17a;
+}
+
+.banner-text h2 span {
+    color: #96746b;
+}
+
+.banner-text p {
+    color: #fff;
+    margin-top: 0.5em;
+}
+
+.banner a {
+    display: inline-block;
+    padding: 1em 1.5em;
+    background-color: #312a26;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: 1.5em;
+}
+
+
+.ads {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+
+.ads-items {
+    width: 48.5%;
+    float: left;
+    height: 350px;
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+    margin-bottom: 3%;
+}
+
+.ads-item1 {
+    margin-right: 3%;
+    margin-bottom: 0;
+    background-image: url('../images/ads-img1.jpg');
+}
+
+.ads-item2 {
+    margin-bottom: 0;
+    background-image: url('../images/ads-img2.jpg');
+}
+
+.ads-item3 {
+    margin-right: 3%;
+    background-image: url('../images/ads-img3.jpg');
+}
+
+.ads-item4 {
+    background-image: url('../images/ads-img4.jpg');
+}
+
+.ads-item5 {
+    margin-right: 3%;
+    margin-bottom: 0;
+    background-image: url('../images/ads-img5.jpg');
+}
+
+.ads-item6 {
+    margin-bottom: 0;
+    background-image: url('../images/ads-img6.jpg');
+}
+
+.ads-text {
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 55%;
+}
+
+.ads-text h3 {
+    text-transform: uppercase;
+    font-size: 2em;
+    color: #fff;
+    text-shadow: 3px 3px 6px #312a26;
+}
+
+.ads-text a {
+    display: inline-block;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    margin-top: 1em;
+    text-shadow: 3px 3px 5px #312a26;
+}
+
+
+.merch {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+
+.section-header {
+    text-align: center;
+}
+
+.section-header span {
+    font-family: 'Raleway', sans-serif;
+    font-weight: 500;
+    font-style: italic;
+    color: #c7a17a;
+}
+
+.section-header h2 {
+    font-size: 2em;
+    text-transform: uppercase;
+    color: #312a26;
+}
+
+.section-header hr {
+    background-color: #c7a17a;
+    height: 2px;
+    width: 25%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 0.5em;
+}
+
+.merch-gallery {
+    margin-top: 2em;
+}
+
+.merch-items {
+    width: 24.25%;
+    float: left;
+    margin-right: 1%;
+    margin-bottom: 1.5em;
+}
+
+.merch-item4,
+.merch-item8,
+.merch-item12 {
+    margin-right: 0;
+}
+
+.merch-items img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.merch-items h3 {
+    color: #312a26;
+    margin-top: 0.5em;
+}
+
+.merch-items a {
+    color: #312a26;
+    text-decoration: none;
+}
+
+.merch-items span {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    font-size: 1em;
+    letter-spacing: 2px;
+    color: #312a26;
+    margin-top: 0.2em;
+    margin-bottom: 0.2em;
+}
+
+.merch-items p {
+    color: #312a26;
+}
+
+
+.discount {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4em;
+    margin-bottom: 4em;
+    height: 350px;
+    background-image: url('../images/discount-img.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.discount-text {
+    text-align: center;
+    width: 60%;
+    position: relative;
+    top: 28%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.discount-text span {
+    font-family: 'Raleway', sans-serif;
+    font-style: italic;
+    color: #fff;
+    text-shadow: 3px 3px 6px #312a26;
+}
+
+.discount-text h2 {
+    font-size: 2em;
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 6px #312a26;
+    margin-top: 0.2em;
+}
+
+.discount a {
+    display: inline-block;
+    padding: 1em 1.5em;
+    background-color: rgba(255, 255, 255, 0.5);
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: #312a26;
+    text-decoration: none;
+    margin-top: 1em;
+}
+
+
+.reservation {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 4em;
+    margin-bottom: 4em;
+}
+
+.reservation form {
+    margin-top: 2em;
+}
+
+.form-group {
+    width: 49.5%;
+    float: left;
+    background-color: #f2f2f2;
+    border-radius: 5px;
+    padding: 2em;
+    height: 700px;
+}
+
+.form-group-1 {
+    margin-right: 1%;
+}
+
+.form-group label {
+    display: block;
+    font-family: 'Raleway', sans-serif;
+    font-weight: 700;
+    color: #312a26;
+    margin-bottom: 0.4em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    display: block;
+    width: 100%;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.95em;
+    padding: 0.9em;
+    margin-bottom: 1em;
+    background-color: #fff;
+}
+
+.form-group textarea {
+    height: 150px;
+}
+
+.form-group p {
+    margin-top: 0.8em;
+    margin-bottom: 0.8em;
+    text-align: center;
+    font-weight: 700;
+    color: #312a26;
+}
+
+.form-group h3 {
+    text-align: center;
+    text-transform: uppercase;
+    color: #312a26;
+    margin-top: 0.4em;
+}
+
+.payment-cards {
+    text-align: center;
+    margin-top: 0.3em;
+}
+
+.payment-cards img {
+    width: 150px;
+}
+
+.res-time {
+    text-align: center;
+    margin-top: 0.5em;
+}
+
+.res-time input {
+    display: inline-block;
+    width: auto;
+    padding: 0;
+    margin-bottom: 0;
+    margin-right: 0.2em;
+}
+
+.res-time label {
+    display: inline;
+    margin-right: 1em;
+}
+
+.res-agreement {
+    margin-top: 0.5em;
+    margin-bottom: 1em;
+}
+
+.res-agreement input {
+    display: inline-block;
+    width: auto;
+    padding: 0;
+    margin-bottom: 0;
+    margin-right: 0.3em;
+}
+
+.res-agreement label {
+    display: inline;
+}
+
+.form-group .btn-send {
+    background-color: #c7a17a;
+    color: #312a26;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+
+.footer {
+    background-image: url('../images/footer-img.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+
+.footer-contents {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer-widgets {
+    width: 24.25%;
+    float: left;
+    margin-right: 1%;
+}
+
+.footer-widget4 {
+    margin-right: 0;
+}
+
+.footer-widgets h3 {
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 3px 3px 6px #312a26;
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+.footer-widgets h4 {
+    color: #fff;
+    margin-top: 0.6em;
+}
+
+.footer-widgets p {
+    color: #c7a17a;
+    font-size: 0.95em;
+}
+
+.footer-widgets table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #fff;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.95em;
+    text-shadow: 3px 3px 6px #312a26;
+}
+
+.footer-widgets th,
+.footer-widgets td {
+    padding-right: 0.4em;
+    padding-bottom: 0.35em;
+    text-align: left;
+}
+
+.footer-form .search-input {
+    float: left;
+    width: 63%;
+    padding: 0.9em;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.9em;
+    background-color: #fff;
+    margin-right: 2%;
+}
+
+.footer-form .search-btn {
+    float: left;
+    width: 35%;
+    padding: 0.9em 0.5em;
+    background-color: #c7a17a;
+    color: #312a26;
+    font-family: 'Raleway', sans-serif;
+    font-size: 0.9em;
+    font-weight: 700;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+.footer-social {
+    background-color: #19100F;
+    color: #fff;
+    padding-top: 1em;
+    padding-bottom: 1em;
+}
+
+.social-contents {
+    width: 85%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.social-widget {
+    width: 33.33%;
+    float: left;
+    text-align: center;
+}
+
+.social-widget h3 {
+    text-transform: uppercase;
+}
+
+.social-widget h3 a {
+    color: #fff;
+    text-decoration: none;
+}
+
+.social-widget img {
+    width: 1.5em;
+    margin-left: 0.3em;
+    margin-right: 0.3em;
+}
+
+.social-widget p {
+    padding-top: 0.3em;
+    font-size: 0.9em;
+}
